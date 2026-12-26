@@ -1,40 +1,44 @@
-# C++ Fundamentals 
 
-Welcome! This repository is my collection of clear, well-commented C++ programs, written to build strong fundamentals.
 
-Strong basics make everything else simpler. Instead of memorizing solutions, this repo focuses on understanding how and why code works, one concept at a time.
 
-## What's Inside
+<h1 align="center">💻 C Programming Code</h1>
 
-- Basics: variables, data types, operators, and input/output
-- Control Flow: conditionals, loops, and pattern printing
-- Functions: parameters, return values, scope, and recursion
-- Arrays and Strings: traversal, searching, sorting, and common problems
-- Pointers and References: how memory works in C++
+<p align="center">
+  <b>Learning to code, one program at a time.</b>
+</p>
 
-## Why This Repo?
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-00599C?logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/github/last-commit/yadavalok23-lab/c-programming-code" alt="Last commit">
+  <img src="https://img.shields.io/github/commit-activity/m/yadavalok23-lab/c-programming-code" alt="Commit activity">
+</p>
 
-- Beginner-friendly: simple code with helpful comments
-- Concept-first: each program explains one idea clearly
-- Organized: folders follow a logical learning order
+---
 
-## Who Is This For?
+## 🚀 About
+This repository records my programming journey. It holds my practice programs as I build strong fundamentals in logic and problem solving.
 
-This repository is ideal for students, self-learners, and anyone preparing for coding interviews or college exams. No prior programming experience is required. If you can run a simple program, you can follow along and grow from there.
+## 🎯 Goals
+- Write clean, readable code
+- Master the basics: loops, functions, arrays and pointers
+- Practise consistently
 
-## Learning Tips
+## ▶️ How to Run
+```bash
+gcc filename.c -o program
+./program
+```
 
-1. Read the comments at the top of each file first.
-2. Try to solve the problem yourself before reading the code.
-3. Change the inputs and observe how the output changes.
-4. Rewrite the program from memory to check your understanding.
+## 🔥 Coding Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yadavalok23-lab&theme=tokyonight" alt="GitHub streak">
+</p>
 
-## Contributing
+## 📈 Contribution Tracker
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yadavalok23-lab&theme=tokyo-night" alt="Activity graph">
+</p>
 
-Found a bug or a cleaner approach? Feel free to open an issue or submit a pull request. Suggestions are always welcome.
+---
 
-## About
-
-All code in this repository is written by me as part of my C++ learning journey. I'll keep adding new programs and topics, so star the repo and check back often.
-
-Happy coding, and keep on learning!
+<p align="center">⭐ If you find this useful, consider giving it a star!</p>
