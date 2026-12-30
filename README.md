@@ -1,7 +1,7 @@
 
 
 
-<h1 align="center">💻 C Programming Code</h1>
+<h1 align="center">💻 C++ Programming Code</h1>
 
 <p align="center">
   <b>Learning to code, one program at a time.</b>
